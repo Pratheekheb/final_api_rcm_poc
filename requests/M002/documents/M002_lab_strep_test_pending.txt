@@ -1,0 +1,26 @@
+================================================================================
+DOCUMENT: M002_lab_strep_test_pending.pdf
+TYPE: Laboratory Order
+PROVIDER: Kaiser Permanente Lab
+DATE: 2025-11-18
+================================================================================
+
+
+LABORATORY ORDER
+
+PATIENT: Sarah Johnson | DOB: 1990-07-22 | MRN: M002
+ORDER DATE: 2025-11-18
+
+TEST ORDERED: Rapid Strep Test (Group A Streptococcus Antigen)
+
+CLINICAL INDICATION: Acute pharyngitis, r/o strep throat
+
+STATUS: PENDING - Results not yet available
+EXPECTED COMPLETION: 2025-11-19
+
+ORDERING PROVIDER:
+Dr. James Wilson, MD
+Family Medicine
+NPI: 3344556677
+
+NOTE: Test results will be communicated to patient and provider when available.

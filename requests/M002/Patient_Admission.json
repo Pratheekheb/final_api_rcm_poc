@@ -1,0 +1,76 @@
+{
+  "member_id": "M002",
+  "patient": {
+    "firstName": "Sarah",
+    "lastName": "Johnson",
+    "dob": "1990-07-22",
+    "gender": "F",
+    "contact": {
+      "phone": "+1-555-889-3344",
+      "email": "sarah.johnson@example.com"
+    },
+    "address": "789 Maple Drive, San Francisco, CA 94102"
+  },
+  "admission_details": {
+    "date_of_admission": null,
+    "date_of_service": "2025-11-25",
+    "type_of_service": "Outpatient Specialist Consultation",
+    "room_type_requested": null,
+    "network_status": "In-Network"
+  },
+  "provider": {
+    "facilityName": "Kaiser Permanente Medical Center",
+    "facilityNPI": "2233445566",
+    "renderingPhysician": "Dr. Lisa Chen",
+    "physicianNPI": "7788990011",
+    "speciality": "Otolaryngology (ENT)"
+  },
+  "service_details": {
+    "cpt_code": "99213",
+    "procedure_name": "Office OPD Visit - Level 3",
+    "diagnosis_code": "J02.9",
+    "diagnosis_description": "Acute pharyngitis, unspecified",
+    "estimated_charges": 1800
+  },
+  "clinical": {
+    "vitals": {
+      "bloodPressure": "118/76",
+      "heartRate": 82,
+      "temperature": "99.8F",
+      "respiratoryRate": 18,
+      "spo2": "99%"
+    },
+    "diagnosis_list": [
+      {
+        "icdCode": "J02.9",
+        "description": "Acute pharyngitis, unspecified",
+        "primary": true
+      }
+    ],
+    "clinical_notes": "Patient presents with severe sore throat for 5 days, difficulty swallowing, and fever. No improvement with OTC medications. Requesting ENT specialist evaluation for possible strep throat or tonsillitis.",
+    "medical_history": {
+      "past_conditions": [
+        "Seasonal allergies"
+      ],
+      "current_medications": [
+        "Loratadine 10mg daily"
+      ],
+      "previous_treatments": [
+        "OTC pain relievers"
+      ],
+      "allergies": [
+        "None"
+      ]
+    }
+  },
+  "referral_details": {
+    "referral_obtained": false,
+    "pcp_name": null,
+    "pcp_npi": null,
+    "referral_number": null
+  },
+  "documents_attached": [
+    "M002_pcp_visit_notes_20251118.pdf",
+    "M002_lab_strep_test_pending.pdf"
+  ]
+}

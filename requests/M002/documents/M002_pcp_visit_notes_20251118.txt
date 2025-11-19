@@ -1,0 +1,39 @@
+================================================================================
+DOCUMENT: M002_pcp_visit_notes_20251118.pdf
+TYPE: Primary Care Visit Notes
+PROVIDER: Dr. James Wilson, MD - Family Medicine
+DATE: 2025-11-18
+================================================================================
+
+
+PRIMARY CARE VISIT NOTE
+
+PATIENT: Sarah Johnson | DOB: 1990-07-22 | MRN: M002
+
+CHIEF COMPLAINT: Sore throat x 5 days
+
+HISTORY:
+34-year-old female presents with severe sore throat for 5 days. Reports difficulty swallowing, fever up to 100.5°F, no improvement with OTC medications. No cough, no congestion. Denies recent sick contacts.
+
+PHYSICAL EXAM:
+- Vital Signs: Temp 99.8°F, BP 118/76, HR 82, RR 18, SpO2 99%
+- Throat: Pharyngeal erythema present, no exudates visualized, tonsils not enlarged
+- Lymph nodes: Mild anterior cervical lymphadenopathy
+- Lungs: Clear to auscultation
+
+ASSESSMENT:
+Acute pharyngitis, unspecified (J02.9)
+Possible strep throat vs viral pharyngitis
+
+PLAN:
+- Rapid strep test ordered (pending)
+- Recommend ENT specialist consultation if no improvement
+- Patient requesting specialist evaluation
+- Continue supportive care, increase fluids
+- Follow up in 2-3 days or PRN
+
+NOTE: Patient has HMO plan - REFERRAL TO ENT REQUIRED but not issued at this visit. Patient instructed to call back for referral if symptoms persist.
+
+Dr. James Wilson, MD
+Family Medicine
+NPI: 3344556677
